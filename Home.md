@@ -1,2 +1,11 @@
-Welcome to the test-guru wiki!
-![](http://prntscr.com/lfdp6x)
+<!--[if IE]><meta http-equiv="X-UA-Compatible" content="IE=5,IE=9" ><![endif]-->
+<!DOCTYPE html>
+<html>
+<head>
+<title>Untitled Diagram</title>
+<meta charset="utf-8"/>
+</head>
+<body><div class="mxgraph" style="max-width:100%;border:1px solid transparent;" data-mxgraph="{&quot;highlight&quot;:&quot;#0000ff&quot;,&quot;nav&quot;:true,&quot;resize&quot;:true,&quot;toolbar&quot;:&quot;zoom layers lightbox&quot;,&quot;edit&quot;:&quot;_blank&quot;,&quot;xml&quot;:&quot;&lt;mxfile userAgent=\&quot;Mozilla/5.0 (Windows NT 6.3; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/69.0.3497.100 Safari/537.36 OPR/56.0.3051.52\&quot; version=\&quot;9.3.4-1\&quot; editor=\&quot;www.draw.io\&quot; type=\&quot;google\&quot;&gt;&lt;diagram id=\&quot;46e274fb-dd2f-21a8-51ea-39ba048195d8\&quot; name=\&quot;Page-1\&quot;&gt;7VhNc9sgEP01PqZjgSTbR8dN2kMzTet02hyxIBItEh6EYju/vmChT6w0dZRYzfRkeMACb9/uYo3gIt5+EGgdXXFM2AiM8XYE348AcJyxr340sssRz3NzIBQUm0kVsKQPxIBjg2YUk7QxUXLOJF03wYAnCQlkA0NC8E1z2h1nzV3XKCQWsAwQs9HvFMsoR6dgUuEfCQ2jYmfHn+UjMSomm5ukEcJ8U4PgxQguBOcyb8XbBWGavIKXfN1lx2h5MEES+ZQFwJsgcAcxXsGZO8XozDEnTeWuuC3B6vKmm/BE/ZwLniWYaBtj1YtkzFTTUU2ypfKHht95pndbjCRS7GpDuntrDKQSCTnXjlHAxdcYJfjzfp/9wCVlzEz8SaTcGT2gTHIFcSEjHvIEsU+cr8vNcGVOHfmGX6Fklw/UzOVX1ffrpM9AKc9EYGZNVqtg6gDoAd8bA7w6KySIREhkF6+g9K4KC8Jjou6vFgnCkKT3zQMgo8+wnFe5UDWMFw97tOt094hlZpcFkiTkxmzd05VbNYmbiEqyXKP9vTcqkpuuNmaJkGT7OH32rc0C6JswMHmgiIpNFVROMSWqBVSBPYenDg81iLohqRwcSSUjp2EJWix9yRRNlCcj4DO19flKqFYoy9sPiDs4Pil3rsXdPEk3RPwDzLnuSZnzLOa+pZq3E7M0HVRo+hZJS10/CR5EHpsOKRQBsPj4/8x5xuvELL3mVFksXe7CWbO+g5Yv82eVWVV/pv7BUCmewlD+9rIM7XVR3udIqcA3J5XK3ECFAttBf6xQyrL1GkKxy7utnLobHojgZcgekIxTE0yukZYscgO2MJyGZ52/8Gzzn05HHbbdX8vh3oEUXmDPVAmYtMrt7EiVWE/qtqGXVIn9lJlnKmDtx4wqtbIpjFQK/ossOFOzy8xzp7zcghCjYaK6gXKueiXBc124aYDY3AzEFGO9zcGy30xlPVT+pzyT3AOyaVeLfir/5M2l80YeOS7ue8/oTvuv/bGlv23oVUv/tB+tdCnFGYxO9PGuiaCKLZ0w8iPrk7XBvgqJKY2PfzPzX0Sa0OlJmm1D/UlTdatvwPn06ks6vPgN&lt;/diagram&gt;&lt;/mxfile&gt;&quot;}"></div>
+<script type="text/javascript" src="https://www.draw.io/js/viewer.min.js"></script>
+</body>
+</html>
